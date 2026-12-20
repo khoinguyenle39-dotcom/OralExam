@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Triết ơi! · Luyện vấn đáp</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body>
+<svg class="sky" viewBox="0 0 1440 440" preserveAspectRatio="none" aria-hidden="true">
+<defs><linearGradient id="mist" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".65"/><stop offset="1" stop-color="#fff"/></linearGradient></defs>
+<path fill="#d6d0fb" d="M0 80L110 33 302 155 382 125 700 310 1120 106 1200 141 1370 26 1440 60V440H0"/>
+<path fill="#eee8ff" d="M0 80L110 33 150 174 382 125 700 310 1120 106 1080 209 1370 26 1320 189 1440 137V440H0"/>
+<path fill="url(#mist)" d="M0 156Q230 160 470 300T1080 260Q1310 138 1440 170V440H0"/>
+<path fill="white" opacity=".68" d="M0 190q50-50 86 7q55-9 60 40H0 M1440 213q-70-60-104 15q-56-12-69 37h173"/>
+</svg>
+<header><strong><b>✦</b> Triết ơi!</strong><nav><button id="list">☷ &nbsp; Ngân hàng câu</button><button id="draw">Bốc thăm</button></nav></header>
+<main>
+<div class="track"><span id="progress"></span><progress value="0" max="8"></progress><button id="saved">☆ Ôn lại</button></div>
+<div class="tools modes"><button id="exam">Thi thử · 2 câu chính</button><button id="variant">Đổi câu cùng mục</button><span id="round"></span></div>
+<div class="tutor">
+<svg viewBox="0 0 190 142" width="176" aria-hidden="true">
+<defs><radialGradient id="orb" cx=".37" cy=".2" r=".8"><stop stop-color="#aaaaff"/><stop offset=".55" stop-color="#726afc"/><stop offset="1" stop-color="#4940db"/></radialGradient></defs>
+<path fill="#a48aff" d="M25 45q1 10 11 11-10 1-11 11-2-10-11-11 10-1 11-11M161 13q1 14 14 15-13 2-14 15-2-13-14-15 12-1 14-15"/>
+<ellipse cx="95" cy="133" rx="47" ry="5" fill="#5541d6" opacity=".13"/>
+<g class="float"><path fill="url(#orb)" d="M40 80C24 40 59 12 96 12s69 32 53 70c-5 13 18 22 1 30-14 7-23-7-37-1-18 8-35 7-54-1-10-5-22 11-30 1-9-11 16-19 11-31"/>
+<path d="M71 59v10m46-10v10" stroke="white" stroke-width="10" stroke-linecap="round"/><path d="M88 73q6 8 13 0" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/>
+<path d="M54 77h8m66 0h8" stroke="#ffbede" stroke-width="6" stroke-linecap="round"/>
+<path d="M94 99Q78 87 51 89l5 26q20-2 38 7 20-9 39-7l5-26q-27-2-44 10" fill="#fff" stroke="#acaaff" stroke-width="3"/><path d="M94 99v21" stroke="#d6d2ff" stroke-width="3"/></g></svg>
+</div>
+<div id="tag"></div>
+<h1 id="question" aria-live="polite"></h1>
+<div class="tools"><button id="hear">◖)) &nbsp; Nghe câu hỏi</button><button id="source">Ý chính · Ảnh</button><button id="star">☆ Lưu câu</button></div>
+<div id="timer" hidden><span></span> <button id="ready">Bắt đầu trả lời</button></div>
+<section>
+<textarea id="answer" aria-label="Câu trả lời" placeholder="Nhập câu trả lời hoặc nhấn mic để nói…" maxlength="3500"></textarea>
+<div class="row"><button id="mic"><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5M8 22h8"/></svg><span>Nhấn để nói</span></button><button class="primary" id="submit">Gửi cho AI &nbsp; ↑</button></div>
+</section>
+<p id="status" role="status"></p>
+<article hidden><h2>Nhận xét của AI</h2><div id="feedback"></div><small id="usage"></small><div class="row"><button id="retry">Trả lời lại</button><button id="probe">Hỏi tiếp</button><button class="primary" id="apply">Luyện vận dụng</button></div></article>
+<div id="examActions" hidden></div>
+<div class="row bottom"><button id="back">‹ &nbsp; Câu trước</button><button id="mainQ">Câu chính</button><button id="next">Câu tiếp &nbsp; ›</button></div>
+<footer>Triết học Mác – Lênin · <span id="ref"></span><br>Bài làm và ý chấm được gửi tới GLM-4.7-Flash của Z.ai. Nếu không chấm được, ứng dụng thử lại qua OpenRouter Free. Tránh nhập thông tin riêng tư. Trình duyệt có thể xử lý giọng nói trực tuyến.</footer>
+</main>
+<dialog><div class="row"><h2></h2><button id="close" aria-label="Đóng">✕</button></div><div id="content"></div></dialog>
+</body></html>

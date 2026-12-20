@@ -1,0 +1,6 @@
+.env
+.env.*
+.playwright-mcp/
+
+.vercel
+.env*

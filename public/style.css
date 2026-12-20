@@ -1,0 +1,59 @@
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 22%,#fff9fc 0%,transparent 58%),linear-gradient(#fce5f4,#e4dfff 51%,#fff 96%) fixed;color:#1b1832;font:16px/1.5 "Segoe UI",Arial,sans-serif;min-height:100vh}
+.sky{position:fixed;bottom:0;width:100%;height:49vh;z-index:-1;pointer-events:none}
+header,.row,.track,nav,.tools,button,strong{display:flex;align-items:center;gap:10px}
+header,.row,.track{justify-content:space-between}
+header{max-width:1220px;padding:24px 5%;margin:auto}
+strong{font-size:26px;letter-spacing:-1.3px;color:#100f20}
+b{background:linear-gradient(150deg,#584fff,#b9b6ff);width:35px;height:35px;line-height:35px;text-align:center;border-radius:12px;color:white}
+button{border:0;background:transparent;font:600 15px "Segoe UI",Arial,sans-serif;color:inherit;border-radius:30px;padding:11px 17px;cursor:pointer;justify-content:center;transition:.18s}
+button:hover:enabled{background:#ffffffad;color:#473de1;transform:translateY(-1px)}
+button:disabled{opacity:.5;cursor:default}
+.primary,#draw,.primary:hover:enabled,#draw:hover:enabled{background:#5650ef;color:white;padding:13px 23px}
+.primary:hover:enabled,#draw:hover:enabled{background:#4239d4}
+main{width:min(700px,92%);margin:12px auto;text-align:center;padding-bottom:20px}
+.track{font-size:14px;color:#524d6b;gap:16px}
+progress{appearance:none;border:none;flex:1;min-width:0;height:7px;border-radius:9px;overflow:hidden;background:#ffffffaa;accent-color:#6356ff}
+progress::-webkit-progress-bar{background:#ffffffaa}
+progress::-webkit-progress-value{background:#6356ff;border-radius:9px}
+#saved,.tools button{font-size:14px;padding:8px;color:#5247c9}
+.tutor{margin:8px auto 0}
+.float{animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){.float{animation:none}}
+#tag{color:#5a4ccc;font-weight:700;font-size:14px}
+h1{font-size:clamp(25px,3vw,36px);line-height:1.25;letter-spacing:-.035em;margin:12px auto 14px;text-wrap:balance}
+.tools{justify-content:center;margin:0 auto 21px;flex-wrap:wrap}
+section,article,dialog{border:1px solid #fff;background:#fffffff5;padding:20px;border-radius:26px;box-shadow:0 10px 38px #4e338616}
+textarea{resize:vertical;border:none;background:transparent;width:100%;font:17px/1.55 "Segoe UI",Arial,sans-serif;color:inherit;min-height:105px;padding:5px 6px}
+textarea:focus{outline:none}
+section:focus-within{box-shadow:0 0 0 2px #9b92ff,0 10px 38px #4e338616}
+textarea::placeholder{color:#77748a}
+section .row{border-top:1px solid #eeeaf6;padding-top:14px;margin-top:5px}
+#mic,#retry,#close{background:#eeecff;color:#4f44dc}
+#mic.active{color:#a32c57;background:#ffe0ea}
+#status,footer,small{font-size:13px;color:#625e78}
+#status{margin:13px 0 0}
+.bottom{color:#514a70;margin:6px 0 18px}
+article,dialog{text-align:left}
+article{margin-top:15px;padding:25px}
+article .row{margin-top:20px;flex-wrap:wrap}
+h2{font-size:22px;margin:0}
+h3{font-size:16px;color:#584bd0;margin-bottom:4px}
+#feedback h3:first-child{color:#157453}
+#feedback h3:nth-of-type(3){color:#a62d44}
+dialog{width:min(620px,94%);max-height:84vh;color:inherit;background:white}
+dialog::backdrop{background:#22194660;backdrop-filter:blur(5px)}
+#content button{width:100%;justify-content:start;text-align:left;padding:14px;border-radius:12px}
+#content button:hover,#content button.current{background:#eeedff}
+#content{margin-top:16px}
+li{margin-bottom:10px}
+summary{cursor:pointer;color:#5446ce;padding:10px}
+#timer{margin-bottom:12px;color:#4a3ccd;font-weight:bold}
+#ready{display:inline-block;background:white}
+[hidden]{display:none!important}
+@media(max-height:790px){header{padding-block:12px}.tutor svg{width:125px}main{margin-top:0}textarea{min-height:82px}.tools{margin-bottom:14px}}
+@media(max-width:540px){header{padding:14px 4%}strong{font-size:21px;gap:6px}b{width:28px;height:28px;line-height:28px}button,#draw,.primary{font-size:14px;padding:12px}nav,.tools{gap:2px}#list{font-size:0}#list:after{content:"Danh sách";font-size:14px}.tools button{padding:6px;font-size:13px}.tutor svg{width:135px}section,article{padding:14px}.row{gap:4px}.track{gap:8px}.bottom button{padding:9px}#mic{gap:5px}}
+.tools.modes{margin:8px auto;flex-wrap:wrap;color:#473de1;font-size:14px}
+#examActions{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin:14px auto}
+#content blockquote{margin:5px 0 18px;padding-left:12px;border-left:3px solid #aaaaff}
